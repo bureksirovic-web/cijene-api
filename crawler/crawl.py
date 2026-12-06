@@ -7,6 +7,7 @@ from time import time
 from typing import List
 
 from crawler.store.base import CrawlerBlocked
+from crawler.store.bakmaz import BakmazCrawler
 from crawler.store.bipa import BipaCrawler
 from crawler.store.boso import BosoCrawler
 from crawler.store.branka import BrankaCrawler
@@ -88,6 +89,7 @@ CRAWLERS = {
     InaCrawler.CHAIN: InaCrawler,
     PetrolCrawler.CHAIN: PetrolCrawler,
     MuellerCrawler.CHAIN: MuellerCrawler,
+    BakmazCrawler.CHAIN: BakmazCrawler,
 }
 
 

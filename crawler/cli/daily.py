@@ -88,6 +88,9 @@ EXPECTED: dict[str, tuple[int, int, int]] = {
     "ina": (392, 2_353, 850_235),
     "petrol": (202, 4_201, 384_774),
     "mueller": (95, 135_841, 3_396_785),
+    # From the 2026-12-06 run: the API listed 99 files for the date and all
+    # 99 were fetched, exit 0. The chain publishes ~99-108 files per day.
+    "bakmaz": (99, 26_530, 1_508_042),
 }
 
 # Crawler processes run from here, so `-m crawler.cli.crawl` resolves.
